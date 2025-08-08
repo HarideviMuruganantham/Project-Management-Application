@@ -35,32 +35,33 @@ A full-stack web application built with MongoDB, Express.js, React, and Node.js 
 
 1. Clone the repo  
    ```bash
-   git clone https://github.com/YourUsername/your-repo-name.git
-   cd your-repo-name
+   https://github.com/HarideviMuruganantham/Project-Management-Application.git
+   cd Project-Management-Application
+   
+# Edit .env with your MongoDB URI and JWT secret
 
 2. Setup backend
-  cd server
-  npm install
-  cp .env.example .env
-  # Edit .env with your MongoDB URI and JWT secret
-  npm start
-  
+  - cd server
+  - npm install
+  - cp .env.example .env
+  - npm start
+
 3. Setup frontend
-  cd ../client
-  npm install
-  npm start
+  - cd ../client
+  - npm install
+  - npm start
 
 ### Folder Structure
-  /client    # React frontend  
-  /server    # Express backend  
+ - /client    # React frontend  
+ - /server    # Express backend  
 
 ### Future Improvements
-  -Add user roles and permissions
-  -Real-time updates with WebSockets
-  -Enhanced UI with drag-and-drop task management
-  -Deployment scripts and CI/CD pipeline
+  - Add user roles and permissions
+  - Real-time updates with WebSockets
+  - Enhanced UI with drag-and-drop task management
+  - Deployment scripts and CI/CD pipeline
 
 ### Contact
-  -Created by Haridevi Muruganantham
-  -Email: haridevimuruganantham@gmail.com
-  -LinkedIn: https://www.linkedin.com/in/haridevi-muruganantham-003926285
+  - Created by Haridevi Muruganantham
+  - Email: haridevimuruganantham@gmail.com
+  - LinkedIn: https://www.linkedin.com/in/haridevi-muruganantham-003926285
