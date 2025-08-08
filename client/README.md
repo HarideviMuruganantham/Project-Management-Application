@@ -1,12 +1,66 @@
-# React + Vite
+# Project Management Application (MERN Stack)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack web application built with MongoDB, Express.js, React, and Node.js (MERN) to help users manage projects and tasks efficiently.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- User Authentication (Sign Up / Login) with JWT token-based security  
+- Create, update, delete projects and tasks  
+- Assign tasks with deadlines and status tracking (To Do, In Progress, Done)  
+- Responsive and clean UI built with React and Tailwind CSS  
+- RESTful API backend built with Express.js and MongoDB  
+- Error handling and input validation  
+- Secure password hashing with bcrypt
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Technologies Used
+
+- **Frontend:** React, Tailwind CSS, Axios  
+- **Backend:** Node.js, Express.js, MongoDB, Mongoose, JWT, bcrypt  
+- **Tools:** Git, GitHub, Postman (for API testing)
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v14 or later) and npm installed  
+- MongoDB installed locally or use a cloud MongoDB service (e.g., MongoDB Atlas)
+
+### Installation
+
+1. Clone the repo  
+   ```bash
+   git clone https://github.com/YourUsername/your-repo-name.git
+   cd your-repo-name
+
+2. Setup backend
+  cd server
+  npm install
+  cp .env.example .env
+  # Edit .env with your MongoDB URI and JWT secret
+  npm start
+  
+3. Setup frontend
+  cd ../client
+  npm install
+  npm start
+
+### Folder Structure
+  /client    # React frontend  
+  /server    # Express backend  
+
+### Future Improvements
+  -Add user roles and permissions
+  -Real-time updates with WebSockets
+  -Enhanced UI with drag-and-drop task management
+  -Deployment scripts and CI/CD pipeline
+
+### Contact
+  -Created by Haridevi Muruganantham
+  -Email: haridevimuruganantham@gmail.com
+  -LinkedIn: https://www.linkedin.com/in/haridevi-muruganantham-003926285
